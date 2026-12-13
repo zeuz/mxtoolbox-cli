@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tests / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets / local config (never commit)
+.env
+.env.*
+*.pem
+*.key
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/plans/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
