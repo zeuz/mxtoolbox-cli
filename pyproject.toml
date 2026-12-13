@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailaudit"
+version = "0.1.0"
+description = "CLI to audit DNS and email infrastructure (orchestrates checkdmarc, dig and swaks)"
+requires-python = ">=3.11"
+dependencies = [
+    "typer==0.29.3",
+    "rich==15.0.0",
+    "pydantic==2.14.4",
+    "checkdmarc==6.0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[project.scripts]
+audit = "mailaudit.cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
